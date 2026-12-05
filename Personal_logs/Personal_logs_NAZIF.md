@@ -139,3 +139,44 @@ The VPN instruction appears beside the game link in the repository README, game 
 - It completed the Markdown from our Study Guide V2: each `draft.md` now holds the full chapter text, and each chapter has a `solutions.md` with answers to all 159 activities and 73 Practice questions, with every calculation recomputed. It made five small consistency corrections, changing the guide and the Markdown together, and did not change the team's learning outcomes, key terms, exercises or AI-use files.
 - It added the module overview, references, chapter READMEs and the submission package (content PDF, ZIP and the revised report based on Safa's draft), and recorded the work in the project log.
 - Still to do: a teammate learner test for each chapter, the coursebook citation and image sources, a Test Bank cross-check, and my own learning reflection. This entry records my instruction and the AI-assisted work, not a teammate review.
+
+### Presentation status and repository clean-up — 23–25 November 2026
+
+- Safa confirmed that our current presentation is the Sojourner deck with its presenter notes (`ScriptPPT.pdf`, 66 pages) and that the 63-slide Pip deck was an earlier attempt we did not use. I removed the Pip deck, the old slide drafts and the unused `assets/diagrams` and `assets/images` folders (`14cf3b8`) and pointed the README at the Sojourner deck.
+- I updated `submissions/stage2/` with the final Video 01 and Video 02 and with the team's project log and combined personal logs (`20c96a6`), and deleted the older copies in `private-submissions/stage2` (`e11e2e2`).
+- I removed the old tutorial documents and the study-guide source folders from the repository and fixed the README links that this broke (`3168d4e`, `c0364cd`). The study-guide source was moved to my local files, not deleted.
+
+### Study guide fixes from the team's review — 24–26 November 2026
+
+- I asked Claude (in Claude Code) to apply the team's "Study guide fixing" document and the screenshots of pages that needed fixing. The chapter order became 1 Fundamentals, 2 Hardware, 3 Networking, 4 Behaviorism, 5 Applications, 6 Strengths and Limitations, with new chapter covers. 37 images were enlarged, the answers and key terms now close each chapter, and the old AI-video links were removed. The guide is now 273 pages.
+- At a teammate's request, the About page's "Learning materials" now lists the study guide, the video tutorials and the PPT slides, with RoverLab described as an interactive tool. The Contents pages got 48 clickable lines.
+- As I asked, these fixes were kept on my computer and not pushed. Safa later uploaded the final guide to GitHub for Stage 3.
+
+### Stage 2 submission report and readable content copy — 25 November 2026
+
+- I asked for the Stage 2 Markdown submission report to be completed exactly as the instructions say, without changing anything on GitHub. Claude built a 14-page Word and PDF report that keeps Safa's 23 November sections and adds the team's later review fixes (R-05 to R-12). I gave it to the team; the team's report on GitHub was left untouched.
+- A teammate asked for a readable content copy: a shorter, picture-rich version of the fixed guide. Claude made a 113-page PDF that keeps every topic, all 159 Pause & Try activities, all practice questions with answers and the key terms, together with the guide's pictures and diagrams.
+
+### New tutorial videos — 26 November 2026
+
+- From two briefs I supplied, Claude made a Hardware video that explains input, processing, memory and output through NASA's Sojourner rover, and a new Video 02 on reinforcement learning in a whiteboard style with one short clip of Edzel. I had no voice recording, so both use a synthetic voice ("George") and no voice was cloned.
+- I then asked for the Hardware video to follow the study guide strictly and to cite it. A second version in the Sojourner deck's design quotes every definition from the guide with its section and page. Claude also made exact voice scripts for both videos so the team can record their own voices later.
+- The team chose the whiteboard Hardware video (6:02) as Video 01 for Stage 3, together with an edited 5:02 version of Video 02.
+
+### RoverLab update and a cleaner Sojourner deck — 27 November 2026
+
+- From the review comments I passed on, Claude added a step-by-step guide inside RoverLab, an information card for every rover part, and a single-file offline version for students who cannot open the website without a VPN. 24 engine tests and 15 browser checks passed; these are automated checks, not a student playtest.
+- I asked for the live link to be updated, so the new version was deployed straight to Vercel; GitHub was not changed.
+- I asked for a cleaner version of our 66-slide Sojourner presentation with bigger text and pictures. Claude kept the intro and outro slides unchanged, rebuilt slides 14–62 one-to-one so the presenter-note page numbers still match, and quoted the guide's definitions with their pages. Safa uploaded its PDF to GitHub for Stage 3.
+
+### Stage 3 materials — 29 November 2026
+
+- Safa uploaded the Stage 3 files: the final study guide, a new Test Bank (70 questions), the clean deck as a PDF, both videos and a five-speaker presentation script. They are in `submissions/stage3/`, and the guide, slides and videos are also in `content/`. Her pushes to `main` redeployed RoverLab from GitHub, so the live site is back to the older version. I have not redeployed it yet.
+- A teammate asked for a readable content copy based on the new GitHub and a submission report. Claude rebuilt the 113-page readable copy with links to the files on GitHub; the chapters did not change because the final guide has the same text. It also wrote a Stage 3 submission report (Word and PDF). At my request the "Remaining gaps and next steps" section was removed, leaving 9 pages.
+- Problems found and passed to the team rather than fixed: the Test Bank has no questions on several sections (1.2, 1.4, 1.5, 3.3, 3.4, 5.2–5.7 and Chapter 6) and two questions on subnetting, which the guide does not teach. The guide still says the video links "will be provided". Both videos carry a clideo.com watermark.
+
+### Status — 5 December 2026
+
+- GitHub has not changed since Safa's uploads on 29 November. Everything I made after 25 November is kept locally and was handed to the team; I have not pushed it.
+- Still open: redeploying the RoverLab update, updating two outdated spots in the Stage 3 report (the new presentation script and the new `content/` folders), recording our own voices for the videos, a learner test of each chapter, and my own learning reflection.
+- This log records my requests and the AI-assisted work (Neogpt earlier, Claude in Claude Code from 23 November); it does not claim teammate reviews or learning that has not happened.
